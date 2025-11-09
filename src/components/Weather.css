@@ -1,0 +1,48 @@
+.weather-card {
+  background: linear-gradient(to bottom, #ffffff, #e3f2fd);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  margin: 20px auto;
+  font-family: 'Roboto', sans-serif;
+}
+
+.weather-card h1 {
+  margin: 0;
+}
+
+.weather-card .city {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.weather-card .icon {
+  font-size: 4rem;
+}
+
+.weather-card .description {
+  font-style: italic;
+}
+
+.weather-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.weather-card .temperature {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.weather-card .change-temp-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+}
